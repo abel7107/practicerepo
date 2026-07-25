@@ -1,0 +1,35 @@
+.link-button {
+  font-size: large;
+}
+.link-button:hover {
+  color: rgb(0, 118, 0);
+}
+.price-p{
+  color:rgb(0, 118, 0);
+}
+.add-to-cart-button{
+  background-color: rgb(255, 216, 20);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+.add-to-cart-button:hover{
+  opacity: 0.8;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+.buy-now-button{
+  background-color: rgb(84, 183, 84);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.buy-now-button:hover{
+  background-color: black;
+  color: rgb(84, 183, 84)
+
+}

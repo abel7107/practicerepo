@@ -1,0 +1,39 @@
+.container {
+  text-align: center;
+  border: 1px solid black;
+  width: 500px;
+  padding: 50px;
+  display: block;
+}
+button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+}
+.cat-style {
+  width: 200px;
+  height: auto;
+  border-radius: 5%;
+}
+.cat-name {
+  font-size: 21px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.cat-friend {
+  font-size: 16px;
+  color: gray;
+  margin: 5px 0;
+}
+.cat-info {
+  display: block;
+  width: 200px;
+  font-size: 14px;
+  color: darkgray;
+  margin-left: 130px;
+}

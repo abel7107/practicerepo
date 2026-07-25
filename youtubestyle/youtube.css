@@ -1,0 +1,16 @@
+.thumbnail {
+  width: 300px;
+  display: block;
+}
+.video-title {
+  width: 270px ;
+}
+.search-bar {
+  display: block;
+}
+.video-preview {
+  width: 300px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 10px;
+}
